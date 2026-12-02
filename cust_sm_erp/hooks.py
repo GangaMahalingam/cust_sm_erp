@@ -8,18 +8,22 @@ app_license = "mit"
 # Apps
 # ------------------
 
-# required_apps = []
+required_apps = ["erpnext", "india_compliance"]
+
+app_logo_url = "/assets/cust_sm_erp/images/sm-logo.svg"
+app_home = "/desk/s-m-industries"
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "cust_sm_erp",
-# 		"logo": "/assets/cust_sm_erp/logo.png",
-# 		"title": "Cust Sm Erp",
-# 		"route": "/cust_sm_erp",
-# 		"has_permission": "cust_sm_erp.api.permission.has_app_permission",
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "cust_sm_erp",
+		"logo": "/assets/cust_sm_erp/images/sm-logo.svg",
+		"title": "S M Industries",
+		"route": "/desk/s-m-industries",
+		"has_permission": "cust_sm_erp.setup.has_app_permission",
+		"sequence_id": 0.5,
+	}
+]
 
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to
@@ -35,7 +39,7 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/cust_sm_erp/css/cust_sm_erp.css"
-# app_include_js = "/assets/cust_sm_erp/js/cust_sm_erp.js"
+app_include_js = "/assets/cust_sm_erp/js/cust_sm_erp.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/cust_sm_erp/css/cust_sm_erp.css"
@@ -96,7 +100,8 @@ app_license = "mit"
 # ------------
 
 # before_install = "cust_sm_erp.install.before_install"
-# after_install = "cust_sm_erp.install.after_install"
+after_install = "cust_sm_erp.setup.after_install"
+after_migrate = "cust_sm_erp.setup.after_migrate"
 
 # Uninstallation
 # ------------
@@ -170,23 +175,13 @@ app_license = "mit"
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"cust_sm_erp.tasks.all"
-# 	],
-# 	"daily": [
-# 		"cust_sm_erp.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"cust_sm_erp.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"cust_sm_erp.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"cust_sm_erp.tasks.monthly"
-# 	],
-# }
+scheduler_events = {
+	"cron": {
+		"*/15 * * * *": [
+			"cust_sm_erp.indiamart.scheduled_sync",
+		],
+	},
+}
 
 # Testing
 # -------
@@ -278,4 +273,94 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+
+# Fixtures
+# --------
+fixtures = [
+	{"dt": "Custom Field", "filters": [["name", "in", ["Item-custom_hsn_and_price_notes"]]]},
+	{"dt": "Property Setter", "filters": [["name", "in", ["Quotation-main-default_print_format"]]]},
+	{"dt": "Print Format", "filters": [["name", "in", ["SM Industries Quotation"]]]},
+	{"dt": "Workspace", "filters": [["name", "in", ["S M Industries"]]]},
+	{
+		"dt": "Sidebar",
+		"filters": [
+			[
+				"name",
+				"in",
+				[
+					"S M Industries",
+					"SM Selling",
+					"SM Buying",
+					"SM Stock",
+					"SM Manufacturing",
+					"SM Accounts",
+					"SM Projects",
+					"SM Service",
+					"SM Setup",
+				],
+			]
+		],
+	},
+	{"dt": "Dock", "filters": [["name", "in", ["cust_sm_erp"]]]},
+	{"dt": "Dashboard", "filters": [["name", "in", ["S M Industries Owner"]]]},
+	{
+		"dt": "Number Card",
+		"filters": [
+			[
+				"name",
+				"in",
+				[
+					"Open Sales Orders",
+					"Pending Receivables",
+					"Machines in Production",
+					"Open Service Calls",
+					"Open Leads",
+				],
+			]
+		],
+	},
+	{"dt": "Letter Head", "filters": [["name", "in", ["S M Industries"]]]},
+	{
+		"dt": "Payment Term",
+		"filters": [
+			[
+				"name",
+				"in",
+				["40% Advance with Order", "50% Before Dispatch", "10% After Installation"],
+			]
+		],
+	},
+	{"dt": "Payment Terms Template", "filters": [["name", "in", ["Machinery Standard"]]]},
+	{"dt": "UTM Source", "filters": [["name", "in", ["IndiaMART", "Referral", "Phone", "Exhibition"]]]},
+	{
+		"dt": "Item Group",
+		"filters": [
+			[
+				"name",
+				"in",
+				[
+					"Sago Machinery",
+					"SS Raw Material",
+					"Bought-Out",
+					"Consumables",
+					"Services",
+					"Scrap",
+					"Sub Assemblies",
+				],
+			]
+		],
+	},
+	{
+		"dt": "Workstation",
+		"filters": [
+			["name", "in", ["Cutting", "Bending/Rolling", "Welding", "Assembly", "Polishing", "Testing"]]
+		],
+	},
+	{
+		"dt": "Operation",
+		"filters": [
+			["name", "in", ["Cutting", "Bending/Rolling", "Welding", "Assembly", "Polishing", "Testing"]]
+		],
+	},
+]
 

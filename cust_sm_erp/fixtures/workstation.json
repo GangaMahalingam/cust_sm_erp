@@ -1,0 +1,182 @@
+[
+ {
+  "description": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Workstation",
+  "holiday_list": null,
+  "hour_rate": 350.0,
+  "modified": "2026-11-25 17:04:41.114182",
+  "name": "Cutting",
+  "off_status_image": null,
+  "on_status_image": null,
+  "plant_floor": null,
+  "production_capacity": 2,
+  "status": "Off",
+  "total_working_hours": 0.0,
+  "warehouse": null,
+  "working_hours": [],
+  "workstation_costs": [
+   {
+    "operating_component": "Wages",
+    "operating_cost": 250.0
+   },
+   {
+    "operating_component": "Electricity",
+    "operating_cost": 100.0
+   }
+  ],
+  "workstation_name": "Cutting",
+  "workstation_type": null
+ },
+ {
+  "description": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Workstation",
+  "holiday_list": null,
+  "hour_rate": 400.0,
+  "modified": "2026-11-25 17:04:40.865396",
+  "name": "Bending/Rolling",
+  "off_status_image": null,
+  "on_status_image": null,
+  "plant_floor": null,
+  "production_capacity": 2,
+  "status": "Off",
+  "total_working_hours": 0.0,
+  "warehouse": null,
+  "working_hours": [],
+  "workstation_costs": [
+   {
+    "operating_component": "Wages",
+    "operating_cost": 280.0
+   },
+   {
+    "operating_component": "Electricity",
+    "operating_cost": 120.0
+   }
+  ],
+  "workstation_name": "Bending/Rolling",
+  "workstation_type": null
+ },
+ {
+  "description": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Workstation",
+  "holiday_list": null,
+  "hour_rate": 450.0,
+  "modified": "2026-11-25 17:04:41.158619",
+  "name": "Welding",
+  "off_status_image": null,
+  "on_status_image": null,
+  "plant_floor": null,
+  "production_capacity": 2,
+  "status": "Off",
+  "total_working_hours": 0.0,
+  "warehouse": null,
+  "working_hours": [],
+  "workstation_costs": [
+   {
+    "operating_component": "Wages",
+    "operating_cost": 320.0
+   },
+   {
+    "operating_component": "Electricity",
+    "operating_cost": 130.0
+   }
+  ],
+  "workstation_name": "Welding",
+  "workstation_type": null
+ },
+ {
+  "description": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Workstation",
+  "holiday_list": null,
+  "hour_rate": 400.0,
+  "modified": "2026-11-25 17:04:41.200399",
+  "name": "Assembly",
+  "off_status_image": null,
+  "on_status_image": null,
+  "plant_floor": null,
+  "production_capacity": 2,
+  "status": "Off",
+  "total_working_hours": 0.0,
+  "warehouse": null,
+  "working_hours": [],
+  "workstation_costs": [
+   {
+    "operating_component": "Wages",
+    "operating_cost": 320.0
+   },
+   {
+    "operating_component": "Electricity",
+    "operating_cost": 80.0
+   }
+  ],
+  "workstation_name": "Assembly",
+  "workstation_type": null
+ },
+ {
+  "description": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Workstation",
+  "holiday_list": null,
+  "hour_rate": 350.0,
+  "modified": "2026-11-25 17:04:41.004327",
+  "name": "Polishing",
+  "off_status_image": null,
+  "on_status_image": null,
+  "plant_floor": null,
+  "production_capacity": 2,
+  "status": "Off",
+  "total_working_hours": 0.0,
+  "warehouse": null,
+  "working_hours": [],
+  "workstation_costs": [
+   {
+    "operating_component": "Wages",
+    "operating_cost": 250.0
+   },
+   {
+    "operating_component": "Electricity",
+    "operating_cost": 100.0
+   }
+  ],
+  "workstation_name": "Polishing",
+  "workstation_type": null
+ },
+ {
+  "description": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Workstation",
+  "holiday_list": null,
+  "hour_rate": 300.0,
+  "modified": "2026-11-25 17:04:41.242359",
+  "name": "Testing",
+  "off_status_image": null,
+  "on_status_image": null,
+  "plant_floor": null,
+  "production_capacity": 2,
+  "status": "Off",
+  "total_working_hours": 0.0,
+  "warehouse": null,
+  "working_hours": [],
+  "workstation_costs": [
+   {
+    "operating_component": "Wages",
+    "operating_cost": 220.0
+   },
+   {
+    "operating_component": "Electricity",
+    "operating_cost": 80.0
+   }
+  ],
+  "workstation_name": "Testing",
+  "workstation_type": null
+ }
+]

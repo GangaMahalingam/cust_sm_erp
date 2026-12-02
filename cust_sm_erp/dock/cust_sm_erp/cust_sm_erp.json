@@ -1,0 +1,87 @@
+{
+ "app": "cust_sm_erp",
+ "creation": "2026-11-25 17:49:59.922582",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "factory-soft",
+   "link_to": "S M Industries",
+   "link_type": "Sidebar",
+   "title": "Home"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "storefront-soft",
+   "link_to": "SM Selling",
+   "link_type": "Sidebar",
+   "title": "Selling & CRM"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "shopping-cart-soft",
+   "link_to": "SM Buying",
+   "link_type": "Sidebar",
+   "title": "Buying & Suppliers"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "shelf-rack-soft",
+   "link_to": "SM Stock",
+   "link_type": "Sidebar",
+   "title": "Stock & Stores"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "automation-cycle-soft",
+   "link_to": "SM Manufacturing",
+   "link_type": "Sidebar",
+   "title": "Production & BOM"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "calculator-soft",
+   "link_to": "SM Accounts",
+   "link_type": "Sidebar",
+   "title": "Accounts & GST"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "gantt-chart-soft",
+   "link_to": "SM Projects",
+   "link_type": "Sidebar",
+   "title": "Installation Projects"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "headset-soft",
+   "link_to": "SM Service",
+   "link_type": "Sidebar",
+   "title": "Warranty & Service"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "sliders-soft",
+   "link_to": "SM Setup",
+   "link_type": "Sidebar",
+   "title": "Company Setup"
+  }
+ ],
+ "modified": "2026-11-26 12:07:15.868968",
+ "modified_by": "Administrator",
+ "name": "cust_sm_erp",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

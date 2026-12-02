@@ -1,0 +1,26 @@
+[
+ {
+  "align": "Left",
+  "content": "\n<div style=\"border-bottom: 2px solid #1f4e79; padding-bottom: 8px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: flex-end; font-family: Arial, sans-serif;\">\n  <div>\n    <div style=\"font-size: 20px; font-weight: 700; color: #1f4e79; letter-spacing: 0.5px;\">S M INDUSTRIES</div>\n    <div style=\"font-size: 11px; color: #444; font-weight: 600;\">Manufacturers of Sago &amp; Starch Processing Machinery</div>\n    <div style=\"font-size: 10px; color: #666; margin-top: 2px;\">Salem Main Road, Rasipuram, Namakkal District, Tamil Nadu - 637408</div>\n  </div>\n  <div style=\"text-align: right; font-size: 10px; color: #444;\">\n    <div><b>GSTIN:</b> 33AABCS4829M1Z4</div>\n    <div><b>Ph:</b> +91 98427 55100 | <b>Email:</b> sales@smindustries-demo.in</div>\n  </div>\n</div>\n",
+  "custom_css": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Letter Head",
+  "footer": "<div style=\"text-align:center; font-size:9px; color:#666; border-top:1px solid #ddd; padding-top:4px;\">S M Industries, Rasipuram | SS304 Sago &amp; Tapioca Starch Machinery | Subject to Namakkal Jurisdiction</div>",
+  "footer_align": "Left",
+  "footer_image": null,
+  "footer_image_height": 0.0,
+  "footer_image_width": 0.0,
+  "footer_script": null,
+  "footer_source": "HTML",
+  "header_script": null,
+  "image": null,
+  "image_height": 0.0,
+  "image_width": 0.0,
+  "is_default": 1,
+  "letter_head_name": "S M Industries",
+  "modified": "2026-11-25 16:14:51.207437",
+  "name": "S M Industries",
+  "source": "Image"
+ }
+]

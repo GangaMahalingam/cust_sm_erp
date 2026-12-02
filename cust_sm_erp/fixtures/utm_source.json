@@ -1,0 +1,34 @@
+[
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "UTM Source",
+  "modified": "2026-11-25 16:14:41.663953",
+  "name": "Exhibition",
+  "slug": null
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "UTM Source",
+  "modified": "2026-11-25 16:16:33.890355",
+  "name": "IndiaMART",
+  "slug": null
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "UTM Source",
+  "modified": "2026-11-25 16:16:33.899116",
+  "name": "Referral",
+  "slug": null
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "UTM Source",
+  "modified": "2026-11-25 16:16:33.900148",
+  "name": "Phone",
+  "slug": null
+ }
+]

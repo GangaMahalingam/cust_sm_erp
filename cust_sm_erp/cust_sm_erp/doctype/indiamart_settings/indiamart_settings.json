@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "creation": "2026-11-26 06:45:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "crm_key",
+  "column_break_im1",
+  "webhook_url",
+  "webhook_secret",
+  "sync_section",
+  "sync_interval_mins",
+  "last_synced_at",
+  "column_break_im2",
+  "last_sync_status"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable IndiaMART Lead Sync"
+  },
+  {
+   "description": "Copy from IndiaMART Seller Panel -> Lead Manager -> Import/Export Leads -> CRM API",
+   "fieldname": "crm_key",
+   "fieldtype": "Password",
+   "label": "IndiaMART CRM Pull API Key"
+  },
+  {
+   "fieldname": "column_break_im1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Paste this URL in IndiaMART Seller CRM Push API (append ?token=<Webhook Secret> if using guest webhook).",
+   "fieldname": "webhook_url",
+   "fieldtype": "Data",
+   "label": "Push API Webhook URL",
+   "read_only": 1
+  },
+  {
+   "description": "Shared secret validated when IndiaMART calls Push API without an ERPNext user session.",
+   "fieldname": "webhook_secret",
+   "fieldtype": "Password",
+   "label": "Webhook Secret Token"
+  },
+  {
+   "fieldname": "sync_section",
+   "fieldtype": "Section Break",
+   "label": "Pull API Schedule & Status"
+  },
+  {
+   "default": "15",
+   "fieldname": "sync_interval_mins",
+   "fieldtype": "Int",
+   "label": "Sync Interval (Minutes)"
+  },
+  {
+   "fieldname": "last_synced_at",
+   "fieldtype": "Datetime",
+   "label": "Last Synced At",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_im2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_sync_status",
+   "fieldtype": "Small Text",
+   "label": "Last Sync Status",
+   "read_only": 1
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-11-26 06:45:00.000000",
+ "modified_by": "Administrator",
+ "module": "Cust Sm Erp",
+ "name": "IndiaMART Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Sales Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Sales User",
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

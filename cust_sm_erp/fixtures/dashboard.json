@@ -1,0 +1,36 @@
+[
+ {
+  "cards": [
+   {
+    "card": "Open Sales Orders"
+   },
+   {
+    "card": "Pending Receivables"
+   },
+   {
+    "card": "Machines in Production"
+   },
+   {
+    "card": "Open Service Calls"
+   },
+   {
+    "card": "Open Leads"
+   }
+  ],
+  "chart_options": null,
+  "charts": [
+   {
+    "chart": "Outgoing Bills (Sales Invoice)",
+    "width": "Half"
+   }
+  ],
+  "dashboard_name": "S M Industries Owner",
+  "docstatus": 0,
+  "doctype": "Dashboard",
+  "is_default": 0,
+  "is_standard": 0,
+  "modified": "2026-11-26 10:11:20.175195",
+  "module": "Cust Sm Erp",
+  "name": "S M Industries Owner"
+ }
+]
